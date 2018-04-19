@@ -6,10 +6,9 @@ Node内部类
 `static class Node<K,V> implements Map.Entry<K,V> {
         final int hash;
         final K key;
-        <font color=#0099ff>
+        
         volatile V val;
         volatile Node<K,V> next;
-        </font>
         Node(int hash, K key, V val, Node<K,V> next) {
             this.hash = hash;
             this.key = key;
