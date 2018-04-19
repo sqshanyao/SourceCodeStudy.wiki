@@ -3,7 +3,8 @@
 * 底层实现思想
   底层原理和HashMap基本一致，采用哈希桶（数组）+链表+红黑树。
 Node内部类
-`static class Node<K,V> implements Map.Entry<K,V> {
+`
+static class Node<K,V> implements Map.Entry<K,V> {
         final int hash;
         final K key;
         volatile V val;
